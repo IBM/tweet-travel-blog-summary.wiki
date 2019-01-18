@@ -1,6 +1,4 @@
 Welcome to the tweet-news-summary wiki!
-
-Welcome to the Knowledge Base wiki!
 # Umbrella SI Journey
 
 Knowledge Base: Leverage IBM Cloud, Watson services, Data Science Experience and Open source technologies to derive insights from unstructured text content generated in various business domains.
@@ -33,7 +31,7 @@ By [Neha Setia](https://www.linkedin.com/in/nehasetia),  [Vishal Chahal](https:/
 
 # Code
 
-* https://github.com/IBM/build-knowledge-base-with-domain-specific-documents/
+* https://github.com/IBM/tweet-news-summary/
 
 # Demo
 
@@ -41,57 +39,61 @@ N/A
 
 # Video
 
-[![](http://img.youtube.com/vi/qMUDB7k8x3I/hqdefault.jpg)](https://youtu.be/qMUDB7k8x3I)
 
 # Overview
 
 In this Code pattern, we address the problem of extracting knowledge out of text and tables in word documents. A knowledge graph is built on the knowledge extracted making the knowledge queryable.
 
-This pattern demonstrates a methodology to derive insights from the document containing raw text, information in tables with IBM Cloud, Watson services, Python package Mammoth, Python NLTK and IBM Data Science experience. The best of both worlds - training and rules-based approach is used to extract knowledge out of documents.
+This pattern demonstrates a methodology to derive insights from the document containing raw text, information in tables with IBM Cloud, Watson services, Python package Mammoth, Python NLTK and IBM Data Science experience. The best of both worlds - training and rules-based approach are used to extract knowledge out of documents.
 
 # Flow
 
-![](doc/source/images/architecture.png)
+![](https://github.com/Neha-Setia/summarizingTheArticleAndTweetingIt/blob/master/doc/source/images/architecture.png)
 
-1. The unstructured text data from the .docx files(HTML tables and free floating text) that need to be analyzed and correlated is extracted from the documents using custom python code.
-2. The text is classified using NLU and also tagged using the code pattern - [Extend Watson text classification](https://github.com/IBM/watson-document-classifier)
-3. The text is correlated with other text using the code pattern - [Correlate documents](https://github.com/IBM/watson-document-co-relation)  
-4. The results are filtered using custom python code.
-5. The knowledge graph is constructed.
+1.  User logs into Watson Studio create an instance which includes object storage.
+2.  User uploads the data file to the object storage.
+3.  User imports a Jupyter Notebook from the URL.
+4.  User runs the processing techniques & creates a statistical model for topics in the notebook.
+5.  User explores the visualization in the notebook and can export the output to object storage.
+
 
 ## Included components
 
-* [IBM Data Science Experience](https://www.ibm.com/bs-en/marketplace/data-science-experience): Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
+* [IBM Watson Studio](https://www.ibm.com/cloud/watson-studio): Analyze data using RStudio, Jupyter, and Python in a configured, collaborative environment that includes IBM value-adds, such as managed Spark.
 
-* [IBM Cloud Object Storage](https://console.ng.bluemix.net/catalog/services/object-storage/?cm_sp=dw-bluemix-_-code-_-devcenter): An IBM Cloud service that provides an unstructured cloud data store to build and deliver cost-effective apps and services with high reliability and fast speed to market.
+* [IBM Cloud Object Storage](https://console.bluemix.net/catalog/services/cloud-object-storage): An IBM Cloud service that provides an unstructured cloud data store to build and deliver cost effective apps and services with high reliability and fast speed to market. This code pattern uses Cloud Object Storage.
 
-* [Watson Natural Language Understanding](https://console.bluemix.net/catalog/services/natural-language-understanding/?cm_sp=dw-bluemix-_-code-_-devcenter): An IBM Cloud service that can analyze text to extract meta-data from content such as concepts, entities, keywords, categories, sentiment, emotion, relations, semantic roles, using natural language understanding.
+* [Jupyter Notebooks](http://jupyter.org/): An open-source web application that allows you to create and share documents that contain live code, equations, visualizations and explanatory text.
 
 ## Featured technologies
 
-* [Data Science](https://medium.com/ibm-data-science-experience/): Systems and scientific methods to analyze structured and unstructured data in order to extract knowledge and insights.
-
-* [Natural Language Processing](https://en.wikipedia.org/wiki/Natural_language_processing)
+* [Data Science](https://developer.ibm.com/code/technologies/data-science/): Systems and scientific methods to analyze structured and unstructured data in order to extract knowledge and insights.
+* [Analytics](https://developer.ibm.com/code/technologies/analytics/): Analytics delivers the value of data for the enterprise.
+* [Python](https://www.python.org/): Python is a programming language that lets you work more quickly and integrate your systems more effectively.
 
 # Blog
 
-Title -  Walkthrough on building a knowledge base by mining information stored in the documents.
+Title -  Unlock new opportunities to grow your business through twitter.
 
-One of the biggest challenge in the industry today is, how to make the machines understand the data in the documents just like a human can understand the context and intent of the document by reading it. The first step towards it is to somehow convert the unstructured information(free-floating text and tables text) to semi-structured format and then process it further. That’s where Graphs play a major role in giving shape and structure to the unstructured information present in the documents. 
+Twitter’s Value for Marketing is not hidden from all of us. Twitter is like the “Swiss Army knife” of social media. Like the classic penknife, which contains a multifaceted toolset designed to serve a variety of functions, you can use Twitter for multiple purposes, depending on your business goals and needs. However, growing your Twitter account and turning it into an actual tool that generates leads and builds up your brand. Growing a real following on Twitter takes more than sending out Tweets whenever your company has a product being released or an upcoming event. It’s about engaging with your target audience and interacting with them. Hashtags are so darn important in doing so. A hashtag is a label used on social media sites that make it easier to find information with a theme or specific content. Associations can use hashtags to reach their target audience and to help members filter information.
 
-This code pattern has been designed to give a detailed description to developers who are keen on building the domain-specific Knowledge Graph. The Code Pattern covers and addresses all the aspects to it, right from the challenges that one can come across while building the knowledge graph and how to resolve them,  how to fine-tuning this code pattern to meet their requirements. This Code pattern makes use of the [Watson NLU](https://natural-language-understanding-demo.ng.bluemix.net/), 
-Extend Watson text Classification Code Pattern to augment the entities picked by [Watson NLU]
-(https://developer.ibm.com/code/patterns/extend-watson-text-classification/) ,
-and correlate documents from different sources to augment the relations picked by [Watson NLU](https://developer.ibm.com/code/patterns/watson-document-correlation/). Basically, it makes the best of both the worlds- rule-based and dynamic Watson NLU. Then the results are filtered to meet the needs of that domain.
+This code pattern has been designed to give a detailed description to developers who are keen on increasing their business through social media marketing. In this Code Pattern, we ran text Summarization on the stories, converted them into a meaningful impactful tweet and tweeted it using twitter API with relevant Hashtags.
 
-View the entire [Knowledge graph](https://github.com/IBM/build-knowledge-base-with-domain-specific-documents/) Journey, including demos, code, and more!
+[A Brief about Text Summarization](https://machinelearningmastery.com/gentle-introduction-text-summarization)
+
+When the reader has completed this code pattern, they will understand how to:
+
+* Quickly summarize the text from documents & news feeds.
+* Create topic modeling on the text to extract important topics.
+* Create visualizations for a better understanding of the data.
+* Interpret the summary and visualization of the data.
+* Tweet it on Twitter.
+View the entire [Summarizing the article And tweeting it](https://github.com/Neha-Setia/summarizingTheArticleAndTweetingIt) Journey, including demos, code, and more!
 
 # Links
+* [Data Science](https://developer.ibm.com/code/technologies/data-science/)
+* [Analytics](https://developer.ibm.com/code/technologies/analytics/)
+* [Python](https://www.python.org/)
+* [Jupyter Notebooks](http://jupyter.org/)
+* [IBM Watson Studio](https://www.ibm.com/cloud/watson-studio)
 
-* (Watson NLU)[https://natural-language-understanding-demo.ng.bluemix.net/]
-
-* (Watson Studio)[https://dataplatform.ibm.com/]
-
-* (Python NLTK)[https://www.nltk.org/]
-
-* (Ultimate Guide to Understand & Implement Natural Language Processing)[https://www.analyticsvidhya.com/blog/2017/01/ultimate-guide-to-understand-implement-natural-language-processing-codes-in-python/]

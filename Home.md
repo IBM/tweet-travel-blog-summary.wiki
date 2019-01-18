@@ -1,33 +1,28 @@
 Welcome to the tweet-news-summary wiki!
 # Umbrella SI Journey
-
-Knowledge Base: Leverage IBM Cloud, Watson services, Data Science Experience and Open source technologies to derive insights from unstructured text content generated in various business domains.
+Text summarization of a Travel blog and tweeting it to increase the reach and expand the business using Watson Studio
 
 # Short Name
 
- Build a knowledge graph from documents.
+Text summarization of a Travel blog and tweeting it with appropriate hashtags.
 
 # Short Description
-
-One of the biggest challenge in the industry today is, how to make the machines understand the data in the documents just like a human can understand the context and intent of the document by reading it. The first step towards it is to somehow convert the unstructured information (free-floating text and tables text)  to somewhat structured format and then process it further. That’s where Graphs play a major role in giving shape and structure to the unstructured information present in the documents. In this Code pattern, we address the problem of extracting knowledge out of **text and tables** in **domain-specific** word documents. A **domain-specific** knowledge graph is built on the knowledge extracted making the knowledge queryable. This Code Pattern is intended to help Developers, Data Scientists to give structure to the unstructured data. This can be used to shape their analysis significantly and use the data for further processing to get better Insights. 
+In this Code Pattern We will demonstrate a methodology to summarize a blog using Watson Studio. This Code Pattern focuses on extractive summarization of the travel blog, extracting keywords converting them into relevant hashtags and tweeting it on twitter.
 
 
 # Offering Type
-
 Cognitive
 
 # Introduction
-
-In any business, word documents are a common occurrence. They contain information in the form of raw text, tables, and images. All of them contain important facts. In this Code pattern, we address the problem of extracting knowledge out of **text and tables** in **domain-specific** word documents. A knowledge graph is built on the knowledge extracted making the knowledge queryable. The best of both worlds - training and rules-based approach is used to extract knowledge out of documents.
-
+ Twitter is like the “Swiss Army knife” of social media. Like the classic penknife, which contains a multifaceted toolset designed to serve a variety of functions, you can use Twitter for multiple purposes, depending on your business goals and needs. In this Code Pattern We will demonstrate a methodology to summarize a blog using Watson Studio. We will make use of the existing Code Pattern Text summarization and visualization using watson studio. You will get the details of the text summarization from the suggested code pattern. This Code Pattern focuses on extractive summarization of the travel blog, extracting keywords converting them into relevant hashtags and tweeting it on twitter to expand their business through social media marketing.
 
 What makes this Code Pattern valuable:
-* The ability to process the tables in .docx files along with the free-floating text. 
-* And also the strategy on combining the results of the real-time analysis by Watson NLU and the results from the rules defined by a Subject matter expert or Domain expert.
- 
+* Text Summarization of the travel blog and tweet it with appropriate hashtags.
+
+
 # Author
 
-By [Neha Setia](https://www.linkedin.com/in/nehasetia),  [Vishal Chahal](https://developer.ibm.com/code/advocates/vishal-chahal), [Manjula Hosurmath](https://developer.ibm.com/code/advocates/manjula-hosurmath)
+By [Neha Setia](https://www.linkedin.com/in/nehasetia), [Manjula Hosurmath](https://developer.ibm.com/code/advocates/manjula-hosurmath)
 
 # Code
 
@@ -42,9 +37,7 @@ N/A
 
 # Overview
 
-In this Code pattern, we address the problem of extracting knowledge out of text and tables in word documents. A knowledge graph is built on the knowledge extracted making the knowledge queryable.
 
-This pattern demonstrates a methodology to derive insights from the document containing raw text, information in tables with IBM Cloud, Watson services, Python package Mammoth, Python NLTK and IBM Data Science experience. The best of both worlds - training and rules-based approach are used to extract knowledge out of documents.
 
 # Flow
 
@@ -73,9 +66,9 @@ This pattern demonstrates a methodology to derive insights from the document con
 
 # Blog
 
-Title -  Unlock new opportunities to grow your business through twitter.
+Title -  Unlock new opportunities to grow your business through Twitter using Watson Studio.
 
-Twitter’s Value for Marketing is not hidden from all of us. Twitter is like the “Swiss Army knife” of social media. Like the classic penknife, which contains a multifaceted toolset designed to serve a variety of functions, you can use Twitter for multiple purposes, depending on your business goals and needs. However, growing your Twitter account and turning it into an actual tool that generates leads and builds up your brand. Growing a real following on Twitter takes more than sending out Tweets whenever your company has a product being released or an upcoming event. It’s about engaging with your target audience and interacting with them. Hashtags are so darn important in doing so. A hashtag is a label used on social media sites that make it easier to find information with a theme or specific content. Associations can use hashtags to reach their target audience and to help members filter information.
+Twitter’s Value for Marketing is not hidden from all of us. However, growing your Twitter account and turning it into an actual tool that generates leads and builds up your brand. Growing a real following on Twitter takes more than sending out Tweets whenever your company has a product being released or an upcoming event. It’s about engaging with your target audience and interacting with them. Hashtags are so darn important in doing so. A hashtag is a label used on social media sites that make it easier to find information with a theme or specific content. Associations can use hashtags to reach their target audience and to help members filter information.
 
 This code pattern has been designed to give a detailed description to developers who are keen on increasing their business through social media marketing. In this Code Pattern, we ran text Summarization on the stories, converted them into a meaningful impactful tweet and tweeted it using twitter API with relevant Hashtags.
 
